@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tube Coffee – ប្រឡងទ្រឹស្តី បេឡាករ និងសេវាករ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1ece0;--card:#fff;--tx:#1d1d1b;--mut:#6b675c;--y:#f2b705;--ok:#137333;--okb:#e6f4ea;--no:#c5221f;--nob:#fce8e6;--ln:#dcd6c6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171612;--card:#25231d;--tx:#f3efe3;--mut:#a8a392;--ln:#3b382e;--okb:#16301f;--nob:#3a1b19;--ok:#7fd69a;--no:#ff8a84}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 "Noto Sans Khmer",system-ui,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:16px 12px 60px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.hd{border-top:10px solid var(--y)}
+.hd h1{margin:4px 0 6px;font-size:1.5rem;font-weight:800}
+.sec{background:var(--tx);color:var(--bg);font-weight:800;border-radius:12px;padding:10px 20px;margin:22px 0 14px}
+.q{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.pt{font-size:.8rem;color:var(--mut);white-space:nowrap;font-weight:400}
+label.o{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;margin-top:6px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+label.o:hover{background:var(--bg)}
+input[type=radio]{accent-color:#b88700;width:18px;height:18px;margin-top:6px;flex:none}
+input[type=text]{width:100%;padding:10px 12px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit}
+.f{display:grid;gap:10px;margin-top:12px}
+.g{width:100%;border-collapse:collapse;font-size:.92rem}
+.g th,.g td{padding:8px 4px;border-bottom:1px solid var(--ln);text-align:center}
+.g td:first-child{text-align:left;min-width:230px}
+.g input{margin:0}
+.g td.ok,.g td.no{font-weight:600}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:8px 14px;margin-bottom:14px;display:flex;justify-content:space-between;font-weight:600;font-size:.9rem}
+button{font:inherit;font-weight:800;background:var(--y);color:#1d1d1b;border:0;border-radius:10px;padding:12px 26px;cursor:pointer}
+button.s{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+.ok{background:var(--okb)}.no{background:var(--nob)}
+.res{font-size:.85rem;margin-top:10px;font-weight:600}
+.res.ok{color:var(--ok);background:none}.res.no{color:var(--no);background:none}
+#sum{text-align:center;border-top:10px solid var(--y)}
+#sum .n{font-size:3rem;font-weight:800;line-height:1.3}
+.badge.ok{color:var(--ok)}.badge.no{color:var(--no)}
+.badge{display:inline-block;padding:4px 22px;border-radius:99px;font-weight:800;font-size:1.2rem}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="card hd">
+<h1>ប្រឡងទ្រឹស្តីផ្នែកបេឡាករ និងសេវាករ</h1>
+<div class="pt">TUBE COFFEE · ពិន្ទុពេញ 70 · ជាប់ពី 60 ឡើងទៅ</div>
+<div class="f">
+<input type="text" id="nm" placeholder="ឈ្មោះ">
+<input type="text" id="idn" placeholder="លេខសម្គាល់">
+<input type="text" id="br" placeholder="សាខា">
+</div>
+</div>
+<div class="bar"><span id="pg">បានឆ្លើយ 0/61</span><span>ពិន្ទុពេញ 70</span></div>
+<div id="qs"></div>
+<div id="act" style="display:flex;gap:10px;margin-top:6px"><button id="sub">ដាក់ស្នើ</button><button class="s" id="clr">សម្អាត</button></div>
+<div id="sum" class="card" hidden></div>
+</div>
+<script>
+const TF=["ត្រូវ","ខុស"],t=(q,a)=>[q,TF,a];
+const S1=[
+t("សេវាបុគ្គលមានតួនាទី ជាអ្នកទទួលការបញ្ជាទិញពីអតិថិជន ការធ្វើភេសជ្ជៈឱ្យបានលឿនរហ័ស និងហ្មត់ចត់ស្របទៅតាមស្តង់ដារ របស់ផ្នែកប្រតិបត្តិការ។",0),
+t("ការស្ទង់ចិត្តអតិថិជន៖ ប៉ិនប្រសព្វក្នុងការធ្វើបទបង្ហាញពីព័ត៌មានផ្សេងៗបានយ៉ាងក្បោះក្បាយ ហើយចំគោលដៅ។",1),
+t("ជំនាញសេវាកម្មរបស់សេវាបុគ្គលមាន 8។",0),
+["តើដំណាក់កាលក្នុងការបំពេញនូវតម្រូវការរបស់អតិថិជនមានអ្វីខ្លះ?",["មុនពេល អំឡុងពេល ក្រោយពេល","តម្រូវការផ្លូវកាយ តម្រូវការផ្លូវចិត្ត"],0],
+["ពាក្យសម្តីនិងកាយវិការប្រាស្រ័យទាក់ទងមានអ្វីខ្លះ?",["ទឹកមុខ ការនិយាយស្តី ការពាក់ទាក់ជម្រើសពាក្យ","ទឹកមុខ សម្លេង កាយវិការ និងជម្រើសពាក្យ"],1],
+t("ការស្វាគមន៍យ៉ាងកក់ក្តៅ៖ ស្វាគមន៍អតិថិជនក្នុងរយៈពេល 5 វិនាទីដំបូង ប្រកបដោយថាមពល និងភាពរីករាយ។",0),
+t("អត់ធ្មត់៖ មិនចេះជិនណាយណាល់ បញ្ហាកើតមានចំពោះមុខ។",1),
+t("ផ្តោតអារម្មណ៍៖ គ្រប់គ្រងសតិអារម្មណ៍ រាល់ហេតុការណ៍។",1),
+["ដើម្បីបង្កើតទំនាក់ទំនងជាមួយអតិថិជន តើអ្នកត្រូវធ្វើដូចម្តេចខ្លះ?",["ត្រូវជម្រាបនូវព័ត៌មានទាំងអស់ដែលពាក់ព័ន្ធនៅនិងផ្ទៃក្នុងហាងទាំងអស់អោយអតិថិជនបានដឹង","ត្រូវមានការស្វាគមន៍ ភាពរួសរាយ ចេះនិយាយលេងសើច និងផ្តល់ភាពកក់ក្តៅដោយចេញពីចិត្ត"],1],
+t("កាយវិការប្រាស្រ័យទាក់ទង៖ ត្រូវញញឹមជានិច្ចព្រោះទឹកមុខជាភាសាមួយដែលបង្ហាញពីអារម្មណ៍ទៅកាន់មនុស្សជុំវិញខ្លួន។",0),
+["តើភាពទាំង 4 របស់សេវាបុគ្គលមានអ្វីខ្លះ?",["ទំនួលខុសត្រូវ ហ្មត់ចត់ រហ័សរហួន និងមានចិត្ត","ទំនួលខុសត្រូវ ហ្មត់ចត់ សេវាកម្មល្អ និងមានចិត្ត"],0],
+t("ពិពណ៌នាអំពីសេវាបុគ្គលមាន 8 មាតិកា។",0),
+["តម្រូវការផ្លូវចិត្តចំពោះអតិថិជន ត្រូវធ្វើដូចម្តេចខ្លះដើម្បីអោយគាត់ពេញចិត្ត?",["ការប្រកាន់ភ្ជាប់នូវអនាម័យ និងគុណភាពជានិច្ច","ការស្វាគមន៍យ៉ាងយកចិត្តទុកដាក់ពីបុគ្គលិកក្នុងហាង"],1],
+t("អត្រាប្តូរប្រាក់៖ ប្រាក់ដុល្លា 1ដុល្លា ត្រូវទទួលពីអតិថិជន 4100រៀល និងអាប់ជូនអតិថិជនវិញ 4000រៀល។",1),
+["តើស្តង់ដារសំអិតសំអាងកាយមានប៉ុន្មានចំណុច?",["9","10"],0],
+t("អារម្មណ៍ដំបូង ស្ថិតនៅលើការធ្វើភេសជ្ជៈឱ្យមានរសជាតិឆ្ងាញ់។",1),
+["តើវិធីដោះស្រាយបញ្ហាផ្សេងៗដែលកើតឡើងមានចំណុចអ្វីខ្លះ?",["សុំទោស ពន្យល់ និងដំណោះស្រាយ","សុំទោស ទទួលខុសត្រូវ និងដំណោះស្រាយ"],0],
+t("រហ័សរហួន៖ ចេះជួយគ្នាទៅវិញទៅមក គ្មានភាពស្ទាក់ស្ទើរ។",0),
+t("ជំនាញការលក់៖ ប៉ិនប្រសព្វក្នុងការធ្វើបទបង្ហាញពីព័ត៌មានផ្សេងៗបានយ៉ាងក្បោះក្បាយ ហើយចំគោលដៅ។",0),
+["រក្សាទឹកមុខ និងអារម្មណ៍ជាមួយស្នាមញញឹមឲ្យមានជានិច្ចទោះជាស្ថិតក្នុងកាលៈទេសៈណាក៏ដោយ។",["រក្សាភាពនឹងនរ","ការសម្តែង"],0],
+t("ភាពកក់ក្តៅ៖ ការស្ងួរសុខទុក្ខ និងការជម្រាបជូននូវរាល់ព័ត៌មានផ្សេងៗ។",0),
+t("របៀបសំពះមាន 6 របៀប។",0),
+["អត្តចរិកទាំង ៣ របស់សេវាបុគ្គលមានអ្វីខ្លះ?",["ការស្វាគមន៍ ការអោយតម្លៃ និងភាពកក់ក្តៅ","ការស្វាគមន៍ ភាពរួសរាយ និងភាពកក់ក្តៅ"],1],
+["តើពាក្យសម្តីប្រាស្រ័យទាក់ទងសំដៅលើអ្វី?",["ទឹកមុខ សម្លេង និងជម្រើសពាក្យល្អ","ចេះបត់បែន មានស្នាមញញឹមនិងភាពរួសរាយ"],0],
+t("ដំណោះស្រាយ៖ បកស្រាយពីស្ថានភាពដែលបានកើតឡើង ជាមួយហេតុផលដែលសមរម្យ។",0),
+["តើពាក្យស្លោកម៉ាកធ្យូបកាហ្វេមានអ្វីខ្លះ?",["រហ័ស តម្លៃសមរម្យ និងសេវាកម្មល្អ","រហ័ស តម្លៃសមរម្យ និងគុណភាពខ្ពស់"],1]
+];
+const G={q:"រៀបចំជំហាននៃការទទួលការកុម្ម៉ង់ដោយផ្ទាល់។ (ជ្រើសរើសលំដាប់ជំហាន 1 ដល់ 10 ក្នុងមួយជួរ)",pts:10,rows:[
+["សួស្តី (ពាក្យស័ក្តិ លោកពូ អ្នកមីង បង អូន)",0],
+["អត់ទោសបង អញ្ជើញកុម្ម៉ង់អ្វីដែរ? (ណែនាំភេសជ្ជៈប្រចាំខែ ភេសជ្ជៈថ្មី ឬកម្មវិធីថ្មីៗ)",1],
+["បងអញ្ជើញកុម្ម៉ង់នំម្ហូប ឬភេសជ្ជៈបន្ថែមទៀតដែរឬអត់ទេបង?",3],
+["បងអញ្ជើញកម្រិតជាតិស្ករ/ជាតិផ្អែមប៉ុន្មានដែរបង?",2],
+["បងអញ្ជើញទូទាត់ជាសាច់ប្រាក់ ឬទូទាត់តាមធនាគារដែរបង?",5],
+["សូមបញ្ជាក់ការកុម្ម៉ង់ជូនបង បងមាន... សរុប...កែវ និងទឹកប្រាក់...",4],
+["បងអាចធ្វើការស្កេនលើអេក្រង់បានបង",6],
+["ឬក៏ ទទួលប្រាក់ពីបង ...រៀល/ដុល្លារ",7],
+["អរគុណច្រើនបង!",9],
+["អាប់ប្រាក់ជូនបង ...រៀល/ដុល្លារ លេខរង់ចាំបងគឺ...",8]]};
+const S2=[
+t("ជំហានទទួលការកុម្ម៉ង់ដោយផ្ទាល់មាន 9 ជំហាន។",1),
+t("បេឡាករជាអ្នកត្រួតពិនិត្យមើលជាសុកភាពក្នុងហាង។",1),
+["តើខាំម៉ែលម៉ាគីអាតូទឹកកកមានតម្លៃប៉ុន្មាន?",["14,000៛","11,500៛"],0],
+["G"],
+["តើប្រភេទភេសជ្ជៈអ្វីខ្លះដែលមិនអាចបន្ថែមកាហ្វេបាន?",["ភេសជ្ជៈកាហ្វេក្តៅ","ភេសជ្ជៈក្រឡុក"],1],
+["តែគូលែនតម្លៃប៉ុន្មាន?",["8,500៛","10,000៛"],1],
+["ខាំម៉ែលឡាតេទឹកកកកែវធំបន្ថែម 1 Shot តម្លៃស្មើនឹងប៉ុន្មាន?",["13,000៛","11,500៛"],0],
+t("សេវាករជា៖ មុខមាត់របស់ហាង ជាអ្នកផ្តល់ភាពកក់ក្តៅជូនដល់អតិថិជន។",0),
+["ភេសជ្ជៈពេញនិយមប្រចាំហាងធ្យូបកាហ្វេជាភេសជ្ជៈអ្វី?",["កាហ្វេថ្នល់ កាហ្វេឡាតេ ទឹកផ្លែជាស៊ីនស្រស់ តែបៃតងទឹកដោះគោ ឡាតេជុងត្រឹម","កាហ្វេថ្នល់ កាហ្វេឡាតេ ទឹកផ្លែជាស៊ីនស្រស់ តែបៃតងទឹកដោះគោ តែ…"],0],
+["ឡាតេទឹកកក និងនំ Croissant 1 set បើសរុបតម្លៃទាំងអស់ស្មើនឹងប៉ុន្មាន?",["18,200៛","18,000៛"],0],
+["តើគេប្រើប្រាស់Appដើម្បីធ្វើអ្វី?",["ទទួលការកុម្ម៉ង់ពីអ្នក delivery","ទទួលការកុម្ម៉ង់ពីអ្នកសេវាក្រៅ"],1],
+["តើភេសជ្ជៈក្រឡុកទាំងអស់ដែលមានលក់នៅក្នុងហាងធ្យូបកាហ្វេមានចំនួនប៉ុន្មានមុខ?",["មានចំនួន 8 មុខ","មានចំនួន 7 មុខ"],1],
+["តើដំណើរការសេវាកម្មមានអ្វីខ្លះ?",["មុនពេល អំឡុងពេល និងក្រោយពេល","ការទទួលកុម្ម៉ង់ ការរៀបចំភេសជ្ជៈ និងការផ្តល់សេវាកម្ម"],1],
+["ភេសជ្ជៈប្រចាំហាងធ្យូបកាហ្វេជាភេសជ្ជៈអ្វី?",["ឡាតេជុងត្រឹម","កាហ្វេថ្នល់"],1],
+t("វិធីសាស្ត្របង្កើនការលក់ជាការណែនាំភេសជ្ជៈ និងម្ហូបប្រចាំខែ ភេសជ្ជៈប្រចាំហាង។",0),
+["នៅពេលដែលអ្នកដឹកជញ្ជូនមកដល់ក្នុងហាង តើបេឡាករត្រូវធ្វើដូចម្តេចខ្លះ?",["ត្រូវសួស្តី សុំពិនិត្យមើល App អ្នកដឹកជញ្ជូនថាដូចគ្នាជាមួយខាងហាងឬទេ រួចប្រគល់លេខរង់ចាំ","ត្រូវសួស្តី សួរលេខរង់ចាំ និងប្រគល់លេខរង់ចាំទៅអោយក្រុមហ៊ុនដឹកជញ្ជូន"],0],
+["តើក្រុមហ៊ុនធ្យូបកាហ្វេសហការជាមួយក្រុមហ៊ុនដឹកជញ្ជូនណាខ្លះ?",["ក្រុមហ៊ុន WOWNOW, ក្រុមហ៊ុន FOODPANDA និងក្រុមហ៊ុន GRABFOOD","ក្រុមហ៊ុន FOODPANDA និងក្រុមហ៊ុន NHAM24 និងក្រុមហ៊ុន GRABFOOD"],0],
+["តើជំហាននៃការរៀបចំ និងវេចខ្ចប់ភេសជ្ជៈជូនអតិថិជនមានប៉ុន្មានជំហាន?",["9 ជំហាន","8 ជំហាន"],1],
+t("ជំហាននៃការវេចខ្ចប់ភេសជ្ជៈមាន 10 ជំហាន។",0),
+["តើ Shot កាហ្វេដែលបន្ថែមមានតម្លៃប៉ុន្មាន?",["1,500៛","1,200៛"],0],
+t("អ្នកវេចខ្ចប់មានតួនាទីវេចខ្ចប់ភេសជ្ជៈតែមួយមុខគត់។",1),
+["របៀបពិនិត្យមើលក្រដាសប្រាក់ 100$ យើញរូបបុរសលោក BENJAMIN FRANKLIN នៅពេលណា?",["ចំកណ្តាលនៃក្រដាសប្រាក់","ពេលក្រោយពន្លឺហើយនៅខាងស្តាំ"],0],
+["តើការបញ្ជាក់ការកុម្ម៉ង់ភេសជ្ជៈនៅជំហានទីប៉ុន្មាននៃទទួលការកុម្ម៉ង់តាមទូរស័ព្ទ?",["5","6"],0],
+t("ប្រធានបទសន្ទនាជាប្រធានបទដើម្បីធ្វើការប្រម៉ូត។",1),
+["អេស្ព្រេសូក្តៅតម្លៃប៉ុន្មាន?",["8,500៛","8,000៛"],1],
+t("សេវាករត្រូវតែជាអ្នកទទួលភ្ញៀវមុនគេ។",1),
+["ភ្ញៀវមានប្រាក់ 50$ បើទិញភេសជ្ជៈអស់ 6.46$ តើនៅសល់ប្រាក់ប៉ុន្មានទៀតបើគិតជាលុយខ្មែរ?",["178,500៛","178,600៛"],1],
+["តើម៉ូកាក្រឡុកមានតម្លៃប៉ុន្មាន?",["12,500៛","12,300៛"],1],
+t("មីនុយភេសជ្ជៈ ទំហំកែវ ម៉ាស៊ីន App បញ្ជរតាំងបង្ហាញភេសជ្ជៈ និងមីក្រូហ្វូន៖ សម្ភារៈទាំងនេះគឺស្ថិតនៅទីតាំងបេឡាករ។",1),
+t("បេឡាករ ពេលដែលទទួលលុយសន្លឹក 100ដុល្លា តម្រូវឱ្យមេការហាងពិនិត្យមើលជាមុនសិន។",0),
+["តើតម្លៃអាមេរិកាណូក្តៅគិតជាប្រាក់រៀលស្មើប៉ុន្មាន?",["10,000៛","8,500៛"],0],
+["តើក្នុងដំណើរការវេចខ្ចប់ បន្ទាប់ពីបិទគម្របត្រូវធ្វើអ្វីបន្ទៀត?",["ជូតសម្អាតកែវ","ពិនិត្យភេសជ្ជៈ និងស្ទិកគី"],0],
+["តើហេតុអ្វីបេឡាករចាំបាច់ត្រូវប្រូម៉ូតពីភេសជ្ជៈប្រចាំខែទៅកាន់អតិថិជន?",["ដើម្បីកុំឱ្យគ្រឿងផ្សំដែលបានត្រៀមទុកខូចខាត","ដើម្បីអោយអតិថិជនបានស្គាល់ និងសាកល្បងរសជាតិភេសជ្ជៈផ្សេងៗ"],1],
+["ក្នុងករណីដែលភេសជ្ជៈរបស់អ្នកដឹកជញ្ជូនត្រូវច្រលំដាក់ទឹកកក តើអ្នកនឹងដោះស្រាយបញ្ហានោះដូចម្តេច?",["ត្រូវទាក់ទងទៅអតិថិជនដើម្បីរកដំណោះស្រាយ","ត្រូវធ្វើភេសជ្ជៈថ្មីជូនអតិថិជន និងកត់ត្រា"],1],
+["ក្នុងការរៀបចំប្រាក់ និងក្រដាស វិក្កយបត្រយើងគួរធ្វើអ្វីខ្លះ?",["ទុកថតទំនេរ សម្រាប់ដាក់ក្រដាសវិក្កយបត្រ និងមានការកត់ត្រាគ្រប់សាច់ប្រាក់ដែលបានទទួល","ទុកថតទំនេរ សម្រាប់ដាក់ក្រដាសវិក្កយបត្រ ក្រដាក់ប្រាក់ធំត្រូវដាក់នៅក្រោមក្រដាសប្រាក់តូច"],1]
+];
+const $=s=>document.querySelector(s);let n=0,done=false;
+const card=(h,q,p)=>`<div class="card" id="c${n}"><div class="q"><span>${n+1}. ${q}</span><span class="pt">${p} ពិន្ទុ</span></div>${h}<div class="res"></div></div>`;
+function build(){
+ n=0;let h='<div class="sec">ផ្នែកទី១ ៖ សេវាបុគ្គល (ត្រូវ ឬ ខុស / ជ្រើសរើស)</div>';
+ const one=(it)=>{const k=n;const r=it[1].map((o,j)=>`<label class="o"><input type="radio" name="q${k}" value="${j}"><span>${o}</span></label>`).join('');const c=card(r,it[0],1);n++;return c};
+ S1.forEach(it=>h+=one(it));
+ h+='<div class="sec">ផ្នែកទី២ ៖ បេឡាករ និងសេវាករ</div>';
+ S2.forEach(it=>{
+  if(it[0]==="G"){
+   const rows=G.rows.map((r,i)=>`<tr data-i="${i}"><td>${r[0]}</td>${[0,1,2,3,4,5,6,7,8,9].map(j=>`<td><input type="radio" name="g${i}" value="${j}"></td>`).join('')}</tr>`).join('');
+   h+=`<div class="card" id="cg"><div class="q"><span>${G.q}</span><span class="pt">${G.pts} ពិន្ទុ</span></div><div style="overflow-x:auto"><table class="g"><tr><th></th>${[1,2,3,4,5,6,7,8,9,10].map(j=>`<th>${j}</th>`).join('')}</tr>${rows}</table></div><div class="res"></div></div>`;
+  } else h+=one(it);
+ });
+ $('#qs').innerHTML=h;
+}
+const all=[...S1,...S2.filter(x=>x[0]!=="G")];
+function prog(){let c=0;all.forEach((_,i)=>{if(document.querySelector(`input[name=q${i}]:checked`))c++});
+ G.rows.forEach((_,i)=>{if(document.querySelector(`input[name=g${i}]:checked`))c+=.1});
+ $('#pg').textContent=`បានឆ្លើយ ${Math.round(c)}/61`}
+// Note: the 10 grid rows count as one question in the progress bar.
+function grade(){
+ let sc=0,miss=0;
+ all.forEach((it,i)=>{const s=document.querySelector(`input[name=q${i}]:checked`);if(!s)miss++});
+ G.rows.forEach((_,i)=>{if(!document.querySelector(`input[name=g${i}]:checked`))miss++});
+ if(miss&&!confirm(`នៅមាន ${miss} សំណួរមិនទាន់បានឆ្លើយ។ តើចង់ដាក់ស្នើមែនទេ?`))return;
+ all.forEach((it,i)=>{
+  const c=$('#c'+i),s=document.querySelector(`input[name=q${i}]:checked`),ok=s&&+s.value===it[2];
+  if(ok)sc++;
+  c.classList.remove('ok','no');c.classList.add(ok?'ok':'no');
+  const r=c.querySelector('.res');r.className='res '+(ok?'ok':'no');
+  r.textContent=ok?'ពិន្ទុ 1/1':'ពិន្ទុ 0/1 · ចម្លើយត្រឹមត្រូវ៖ '+it[1][it[2]];
+ });
+ let gs=0;
+ G.rows.forEach((r,i)=>{const s=document.querySelector(`input[name=g${i}]:checked`),ok=s&&+s.value===r[1];
+  const tr=document.querySelector(`tr[data-i="${i}"]`);tr.classList.remove('ok','no');tr.classList.add(ok?'ok':'no');if(ok)gs++});
+ sc+=gs;
+ const gr=$('#cg .res');gr.className='res '+(gs===10?'ok':'no');
+ gr.textContent=`ពិន្ទុ ${gs}/10 · ចម្លើយត្រឹមត្រូវ៖ `+G.rows.map((r,i)=>`${i+1}→${r[1]+1}`).join(' · ');
+ const pass=sc>=60,sm=$('#sum');sm.hidden=false;
+ sm.innerHTML=`<div class="pt">${$('#nm').value||''} ${$('#idn').value?'· '+$('#idn').value:''} ${$('#br').value?'· '+$('#br').value:''}</div>
+ <div>ពិន្ទុសរុប</div><div class="n">${sc} / 70</div>
+ <div class="badge ${pass?'ok':'no'}">${pass?'ជាប់':'ធ្លាក់'}</div>
+ <p class="pt">ជាប់ពី 60 ពិន្ទុឡើងទៅ</p><button id="re">សាកល្បងម្តងទៀត</button>`;
+ $('#re').onclick=reset;$('#act').style.display='none';sm.scrollIntoView({behavior:'smooth'});
+ document.querySelectorAll('input[type=radio]').forEach(x=>x.disabled=true);
+}
+function reset(){build();bind();$('#sum').hidden=true;$('#act').style.display='flex';prog();scrollTo({top:0,behavior:'smooth'})}
+function bind(){$('#qs').addEventListener('change',prog)}
+$('#sub').onclick=grade;
+$('#clr').onclick=()=>{if(confirm('សម្អាតចម្លើយទាំងអស់?'))reset()};
+n=0;build();bind();
+</script>
+</body>
+</html>
